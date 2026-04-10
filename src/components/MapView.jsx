@@ -158,7 +158,7 @@ export default function MapView() {
         new MapboxGeocoder({
           accessToken: MAPBOX_TOKEN, mapboxgl,
           placeholder: '輸入地址或地點...',
-          language: 'zh-TW', countries: 'tw', marker: true,
+          marker: true,
         }),
         'top-right'
       )
